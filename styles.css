@@ -1,0 +1,111 @@
+* {
+    font-family: Figtree;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: hsl(47, 88%, 63%);
+}
+
+.container {
+    background-color: white;
+    width: 310px;
+
+    
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    box-shadow: 8px 6px black;
+}
+
+.cover-image {
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.type-tag {
+    background-color: hsl(47, 88%, 63%);
+    text-align: center;
+    width: 20%;
+    padding: 5px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.date-released {
+    margin: 12px 0px 16px 0px;
+    font-size: small;
+    font-weight: 600;
+    color: hsl(0, 0%, 7%);
+}
+
+.container h1 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: 800;
+    user-select: none;
+}
+.container h1:hover {
+    transition: 0.2s;
+    color: hsl(47, 88%, 63%);
+
+    cursor: pointer;
+}
+
+.description {
+    color: hsl(0, 0%, 42%);
+}
+
+.author-container {
+    display: flex;
+    align-items: center;
+}
+
+.author-img {
+    width: 25px;
+    float: left;
+}
+
+.author-txt {
+    font-size: .8rem;
+    font-weight: 800;
+    margin: 10px;
+    float: left;
+}
+
+/* mobile */
+@media (max-width: 375px) {
+    .container {
+        width: 76%;
+    }
+
+    .type-tag {
+        font-size: 12px;
+        font-weight: 800;
+    }
+
+    .container h1 {
+        font-size: 20px;
+    }
+
+    .date-released {
+        font-size: 0.74rem;
+    }
+
+    .description {
+        color: hsl(0, 0%, 42%);
+        font-size: 0.9rem;
+    }
+}
